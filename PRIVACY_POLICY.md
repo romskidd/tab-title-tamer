@@ -1,6 +1,6 @@
 # Tab Title Tamer - Privacy Policy
 
-_Last updated: August 19, 2026_
+_Last updated: December 12, 2026_
 
 Tab Title Tamer is a browser extension that lets you control how your tabs are
 displayed: freeze tab titles, remove notification counts, set custom titles,
@@ -27,6 +27,15 @@ To do its job, the extension reads the **title, address and icon markup** of
 the pages you visit, entirely inside your browser, in order to apply the rules
 you defined. None of this is transmitted anywhere, logged, or stored beyond
 the rule data described above.
+
+## The one thing the extension runs inside a page
+
+Some sites put their title back the instant it is changed. On those sites
+only, the ones listed under "Titles held inside the page" in the settings,
+the extension runs a small script inside the page so the site cannot keep
+overwriting the title you chose. The site then reads back its own title. The
+script collects nothing and sends nothing, and you can remove any site from
+that list.
 
 ## The one thing the extension fetches from a website
 
